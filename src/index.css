@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --bg-main: #020617;       /* page background */
+    --bg-card: #0f172a;       /* cards */
+    --accent: #f97316;        /* orange accent */
+    --text-main: #ffffff;
+    --text-muted: #94a3b8;
+  }
+
+  body {
+    @apply bg-[var(--bg-main)] text-[var(--text-main)];
+  }
+}
+
+
+
+body {
+  @apply bg-[#0b0f19] text-white;
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 rgba(249, 115, 22, 0);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(249, 115, 22, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(249, 115, 22, 0);
+  }
+}
+
+.glow-pulse:hover {
+  animation: pulseGlow 1.5s ease-in-out infinite;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out;
+}
